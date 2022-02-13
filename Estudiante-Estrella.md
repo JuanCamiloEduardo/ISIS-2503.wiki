@@ -1,6 +1,6 @@
 # Arquitectura y Diseño de Software
 ***
-
+![](https://educacionestrella.com/wp-content/uploads/2022/01/Logo-Estrella-2022-1.png)
 ## TEAM 2
 ***
 
